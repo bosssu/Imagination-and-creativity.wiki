@@ -1,7 +1,1 @@
-![1683377183 7976735](https://user-images.githubusercontent.com/20857441/236628309-e1fb75b2-314b-461a-ad2b-966ffd033eba.gif)
-![1683377210 9097834](https://user-images.githubusercontent.com/20857441/236628337-659643bd-3154-4cb7-a764-5ca67e27b451.gif)
-![dreamdate1](https://user-images.githubusercontent.com/20857441/236628345-2592c4cc-9ca2-4a51-bf31-e7b471b367cf.gif)
-![origin_202011171858365366](https://user-images.githubusercontent.com/20857441/236628379-dd830e26-109b-4ae2-86e3-2b2ff031cbc3.gif)
-![sex2](https://user-images.githubusercontent.com/20857441/236628388-39ec9192-2b78-4819-be5f-fae23e39380c.gif)
-![Rebirth Mr Wang 2020-12-09 19-57-15-635 (3) (2)](https://user-images.githubusercontent.com/20857441/236628394-6971b041-05f0-40b1-822b-9c0aff1148df.gif)
-![origin_202011211929135472](https://user-images.githubusercontent.com/20857441/236628398-e89f9fbc-c718-4a6c-a72c-29e6abf4857e.gif)
+
